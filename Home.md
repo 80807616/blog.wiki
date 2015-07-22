@@ -1,1 +1,1 @@
-Welcome to the blog wiki!
+这个还可以用来当博客使呢。
