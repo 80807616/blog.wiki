@@ -1,6 +1,8 @@
-. git的安装和配置
+git的安装和配置
+
 （1）使用yum源安装git
 `yum install git`
+
 （2）创建git用户并设置密码
 `
     #useradd --home /home/git git
